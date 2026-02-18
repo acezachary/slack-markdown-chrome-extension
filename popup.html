@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body {
+      width: 420px;
+      padding: 16px;
+      font-family: system-ui, sans-serif;
+      font-size: 13px;
+      background: #1a1d21;
+      color: #d1d2d3;
+      margin: 0;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 14px;
+      color: #e8e8e8;
+    }
+    #status {
+      color: #e8912d;
+      margin-bottom: 10px;
+      min-height: 18px;
+    }
+    textarea {
+      width: 100%;
+      height: 300px;
+      background: #222529;
+      color: #d1d2d3;
+      border: 1px solid #3d3f44;
+      border-radius: 6px;
+      padding: 10px;
+      font-size: 12px;
+      font-family: monospace;
+      resize: vertical;
+      box-sizing: border-box;
+    }
+    button {
+      margin-top: 10px;
+      width: 100%;
+      padding: 8px;
+      background: #007a5a;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    button:hover {
+      background: #148567;
+    }
+    button:disabled {
+      background: #3d3f44;
+      cursor: default;
+    }
+  </style>
+</head>
+<body>
+  <h2>Slack Thread → Markdown</h2>
+  <div id="status">Extracting thread...</div>
+  <textarea id="output" readonly placeholder="Thread markdown will appear here."></textarea>
+  <button id="copyBtn" disabled>Copy to Clipboard</button>
+  <script src="popup.js"></script>
+</body>
+</html>
